@@ -1,6 +1,6 @@
 # # Clean India – AI-Based Smart Garbage Reporting System
 
-**Smart Waste Reporting & Civic Intelligence Platform**
+AI-powered smart waste management system that allows users to report garbage using images and live location. The application analyzes the uploaded image, calculates a dirtiness index, and forwards complaints to the Nagar Nigam for timely cleaning.
 
 ## Tech Stack
 | Layer      | Technology                                  |
