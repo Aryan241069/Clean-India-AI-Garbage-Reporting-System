@@ -1,4 +1,4 @@
-# 🌿BIN-GO — Vanilla JS Edition
+# # Clean India – AI-Based Smart Garbage Reporting System
 
 **Smart Waste Reporting & Civic Intelligence Platform**
 
